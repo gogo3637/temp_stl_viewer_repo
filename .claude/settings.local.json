@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-react-app:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npm start)",
+      "Bash(taskkill:*)",
+      "Bash(curl:*)",
+      "Bash(for i in {2..5})",
+      "Bash(echo:*)",
+      "Bash(done)",
+      "Read(C:\\Users\\20250004\\Downloads\\ParaView-master\\ParaView-master/**)",
+      "Read(C:\\Users\\20250004\\Downloads\\ParaView-master\\ParaView-master/**)",
+      "Read(C:\\Users\\20250004\\Downloads\\ParaView-master\\ParaView-master/**)",
+      "Read(C:\\Users\\20250004\\Downloads\\ParaView-master\\ParaView-master\\Remoting\\Views/**)",
+      "Read(C:\\Users\\20250004\\Downloads\\ParaView-master\\ParaView-master\\Remoting\\Views/**)",
+      "Read(C:\\Users\\20250004\\Downloads\\ParaView-master\\ParaView-master\\Remoting\\Views/**)",
+      "Read(C:\\Users\\20250004\\Downloads\\ParaView-master\\ParaView-master/**)",
+      "Read(C:\\Users\\20250004\\Downloads\\ParaView-master\\ParaView-master\\Clients\\ParaView\\Testing\\XML/**)",
+      "Read(C:\\Users\\20250004\\Downloads\\ParaView-master\\ParaView-master\\Remoting\\Views/**)",
+      "Read(C:\\Users\\20250004\\Downloads\\ParaView-master\\ParaView-master/**)",
+      "Read(C:\\Users\\20250004\\Downloads\\ParaView-master\\ParaView-master/**)",
+      "Bash(dir:*)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)",
+      "Bash(git reset:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
